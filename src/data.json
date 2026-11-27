@@ -1,0 +1,30 @@
+{
+    "books": [
+        {
+            "title": "Python Basics",
+            "author": "John",
+            "genre": "Programming",
+            "isbn": "101"
+        },
+        {
+            "title": "SQL Fundamentals",
+            "author": "David",
+            "genre": "Database",
+            "isbn": "102"
+        }
+    ],
+    "members": [
+        {
+            "name": "Likitha",
+            "email": "likitha@gmail.com"
+        }
+    ],
+    "loans": [
+        {
+            "book_isbn": "101",
+            "member_email": "likitha@gmail.com",
+            "due_date": "2026-12-05",
+            "status": "Returned"
+        }
+    ]
+}
